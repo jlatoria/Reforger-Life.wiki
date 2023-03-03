@@ -22,4 +22,4 @@ The federal police have a massive arsenal and have access to AT systems, Machine
 
 ### Intelligence Service
 
-The state intelligence service is a small organization with a role of gathering intelligence for the state. Their main responsibilities in practice revolve around infiltration of organizations within the state. They have the power to detain civilians however they do not have the power to make civilian arrests. They do however have the power to arrest and seize equipment from 
+The state intelligence service is a small organization with a role of gathering intelligence for the state. Their main responsibilities in practice revolve around infiltration of organizations within the state. They have the power to detain civilians however they do not have the power to make civilian arrests. They do however have the power to arrest and seize equipment from anyone who is a part of a state enemy organization. 
