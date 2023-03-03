@@ -3,7 +3,7 @@
 
 This goal of this project is to create a similar experience to Altis life while improving upon the core gameplay. We plan to use the Enfusion tools and more exposed modding API to allow us to create a better user experience. We hope to make the tasks which correspond to jobs more interesting and in-depth. 
 
-### The core planned features include:
+### Planned Features:
 
 * A persistent global economy with with supply and demand system.
 * License/training based job system with persistence 
