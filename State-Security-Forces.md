@@ -20,4 +20,6 @@ The peoples guard is a militarized police force serving like a national guard. T
 The federal police have a massive arsenal and have access to AT systems, Machine guns, and armored vehicles. They have body armor and helmets. 
 
 
-### 
+### Intelligence Service
+
+The state intelligence service is a small organization with a role of gathering intelligence for the state. Their main responsibilities in practice revolve around infiltration of organizations within the state. They have the power to detain civilians however they do not have the power to make civilian arrests. They do however have the power to arrest and seize equipment from 
