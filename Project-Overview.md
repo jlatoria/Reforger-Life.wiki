@@ -13,8 +13,10 @@ This goal of this project is to create a similar experience to Altis life while 
 * A rich world built around a logical government structure and organizations
 * Support units like medics and repair services
 * Playable Security Forces
-* > Civil Police
+* > Peoples Police
 * > State Security Services
-* > > Gendarmerie
-* > > Federal police 
-* > > Intelligence service 
+* > > Gendarmerie (Peoples Guard)
+* > > Federal police (FP)
+* > > Intelligence service (IS)
+* Different Ranks within each organization and loadouts
+
