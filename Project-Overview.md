@@ -17,4 +17,4 @@ This goal of this project is to create a similar experience to Altis life while 
 * > State Security Services
 * > > Gendarmerie
 * > > Federal police 
-* > state intelligence services 
+* > > Intelligence service 
