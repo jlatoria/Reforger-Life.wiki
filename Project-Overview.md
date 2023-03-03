@@ -14,7 +14,7 @@ This goal of this project is to create a similar experience to Altis life while 
 * Support units like medics and repair services
 * Playable Security Forces
 * > Peoples Police
-* > State Security Services
+* > [State Security Services](https://github.com/jlatoria/Reforger-Life/wiki/State-Security-Forces)
 * > > Gendarmerie (Peoples Guard)
 * > > Federal police (FP)
 * > > Intelligence service (IS)
