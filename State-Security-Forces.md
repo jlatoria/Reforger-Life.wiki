@@ -1,24 +1,42 @@
 # Overview Of The 3 State Level Security Forces
 
-State security forces are not part of the peoples police. The role of the peoples police is more civil such as traffic laws, response to calls, protecting order, and finding contraband. State security forces have more capabilities and jurisdictional powers. 
-
-![](https://lh3.googleusercontent.com/8mfsDCIhnU1QMelTxEMQE19uhtsAiVVBy4R6SqAkwnWCx0pDm_6m20d7okPJcyTb02hoAundXJw7q7fjbhvmZCLf6vDuGFq5qw_kPSWURGdSOeoDz8TrS9ebWD6tKy50EESlTYTsQgBQnf-Q8bGpYlq98kD7_m86weaFa6D2ZwTgeJW8Il9tWnD9cvwvlyFSOTkxnrfvgi7eEBecUPSoeowHPIg8wSNus3oGzumn0GXWZwbiy6leitJX35N0tR_w5O5Lj4gALdqdXoPGvpUczFHnhP3nIOucYCd1Cbm75ZawTx4inlAiAc--6N9XvUNuN0LcjMldlMNCeDIy49Jf6ocukt0g_8Xt_Buyp_aGJ4oJo6RmO2BJzdGucyZbn5SwbIvYeuxOh3vs0kWjRXxOzElCNO4zLQcjwmrVVItf17o98Pep1ZA196a0gCN7s4Zy3bSfRVBnSdJXQqkd6CQCZaVJo4qLMEv__st92X0vX7IkS4sWW8xd-aXWqoC5ty-rUXd4b_DfchroOucAyt7DHJQxkFN5x7KmV0DznOwrpK177lcWacZtb-mho6dG1s2_bkKRZfm2lSr5KsVWS-ZI6KBBx516ZE9WRDaPN_792x7gVBFyNk-JGRMPtAoLDS6JtGtqc8ACpM6uXCF2RkrGt76Wzz51DBvVMGhdTTgP78lHAMoiZsp3Xv1j8Fg4WRyT4KLwgqcMJZmXM8LaULestzQ51lieI_BSUYxNAFJonr0yM3iFLjDnzZLcRVZ6IqThKJFp5wNcDmBrGHTJqR5M_4RvyYWcoydcLJLMvDqIXu96ABtkROWGagMoQ7LdghOwe7xOl4QskpwnM3fM1koDcUVKbscipHmS-3VLCN6ktKAMR1q1KjErll-rmVV1VtN8ap7S6hKuAtdDkb4_jRONsH8vmrgmcTWKIhRe_gDZqv7w1V2vntcaWSpxkD3JDTuYDFefbqnzeaaJkdbUjbQ=w1698-h955-no?authuser=0)
+State Security Forces are considered part of the Office of State Security (**OSS**) of Ageria. As their name suggests, their primary goal is maintaining the security of the state of Ageria from threats foreign and domestic. Each of the forces that fall under the **OSS** serve a different purpose. 
 
 ### State security forces are broken into 3 distinct groups:
 
-* (FP) Federal Police 
+* (NP) National Police 
 * (PG) Peoples Guard 
 * (IS) Intelligence Services
 
-### Federal Police
+### National Police
+
+The National Police enforce all the same civil offenses as the Peoples Police but also have focus on dealing with larger criminal gangs, violent groups, terrorist threats, and political disruption. They have the power to detain, make arrests, and use force when needed against anyone within Ageria. Officers of the National Police have the power to arrest even others within the government structure in case of corruption as well as make political arrests of those who subvert the state. 
+
+Because their role involves dealing with more violent and capable organizations, the National Police are better armed and equipped than their counterparts within the Peoples Police. 
+
+**### National Police Equipment:**
+
+**Primary Weapons:**
+AK74, 
+AKS74U,
+SVD,
+PP43,
+APS,
+GP25 (Non-Leathal Only)
+
+**Secondary:**
+PM,
+TT33
+
+**Grenades:**
+Stun Grenades,
+Smoke Grenades,
+Tear Gas Grenades
 
 
 
-Federal police are used to enforce all the same civil offenses as the peoples police but also have focus on dealing with larger criminal gangs, violent groups, terrorist threats, and political disruption. They have the power to detain, make arrests, and use force when needed. Federal police have the power to arrest even others within the government structure in case of corruption as well as make political arrests of those who subvert the state. 
 
-[![](https://photos.google.com/album/AF1QipOxiH6E1JEeFMPeridQb4DyGKbpjmxMEb6feiMh/photo/AF1QipOUxTfjx_auQaiiI-XRk_V_QwB525XSeOwfE08V)](https://lh3.googleusercontent.com/cAOZsNTb1MGJ2SyAxg5mK_WZdL-Wo0oC92QGfDX9HdWYmUXPXiiSJK4lEDMETPaeF11mSLnPkbRjzTGGPecBeBrgaOO42aywBTTDzHOWR_8j2HcQ1TnNwnBCHZD3ChrzJKzuOEEUVQ5kMtEIfwiodf1g1Y5sIGHlcNtLJpLaeS9iKOClLquuj1dCbrMbmYLZx4DSUZJ0MzpzDVSJBIUWLQQaH9LsCM2DAMC0sjw07b9-CZkgv5E-Wc_YHA_W2h3NASW72puj13BzDh_561fUhn8GXCvc44LNeKQ4k79J4nEA3GgUiAhtUSvgeefYiCXSgKa2Otqq9P03gNXAoQRO2A6qdD38bcFvSWDCPnsJtSkg7aYn-2UtQ7CdZgsgqV4_wgGlVsmVlMk0PmRISQqwbeNQWz99T9wQKlDPFkEnWvvPdn7IN9w-LZSjcvW4vz9fGqQNF0-Ai-WFyEDhg6Q1s-GtGj9F7DEsoW8rqdxFkgKWGrDl-T6SM0aFbjcWTAWxIQg3O5iVS0g8rBCu-ft3xvvfQ4r9gXF6U8cbRVGqXpU1T83rOTlcmUwMFRNrA7TX0fOYpOs92akE9S5NzFGT9vWh1u2TypexsBECxAO2HATZY1y9cdEAetjFEKw4Z4oSrAVEcbIEVGu5cuN7lXbVTqhupF7hr-WdLi5GFC9rQsBaVQgH8oJFaVo-E4lYiPlfPRBzj-UjdLwwpcHy97tof_xUGlENpBX0ZPeNaNR2pE4VPKTk7ozxNQAVILn_lW_8MkwF-fGcTg3ESKzDfwR18-KRLI4tNS5SovWFa3nU56TsZK7pEtpAskpGqohFKM2eqhTHJ7U77tsy8LhDkXGpuBDgqE_RQhSbeh9mDssCOAUc8Z5aqGWQL7eM63PQOPBIYZAK4ozPLLig_fqyBc1zJq-KB1W3zd_n0XCYTJSsv9fzSXlpbPpWeQThIUlAD_btMul_qLCl-ivN4L_WBPY=w1698-h955-no?authuser=0)
 
-The federal police are better armed and equip, they field rifles and carbines along with the standard issue pistols. Load bearing vests and helmets. 
 
 ### Peoples Guard (Gendarmerie)
 
