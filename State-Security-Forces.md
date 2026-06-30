@@ -23,10 +23,9 @@ Because their role involves dealing with more violent and capable organizations,
 
 **Specialist Roles (Suffix)**
 
-* Riot Control Specialist
-* Designated Marksman
-* Driver
-* Drug Intervention
+* Riot Control Specialist (RCS)
+* Designated Marksman (DM)
+* Substance Control Specialist (SCS)
 
 
 
@@ -53,6 +52,37 @@ Tear Gas Grenades
 ### Peoples Guard 
 
 The Peoples Guard is a heavily armed paramilitary element of the state security forces. They are used as the military wing of the OSS acting like a national guard. Their primary role in the OSS is to provide a quick reaction capability when more firepower is needed. Additionally the Peoples Guard is used to protect people and places of national importance. They are notably used to protect political figures during events, respond to terrorist activities, conduct raids/engage in fights with separatist forces, and help maintain order in civil crisis. The peoples guard has the ability to detain anyone within Ageria however they only have arrest powers against combatant forces unless civil crisis has been declared. In the event of civil crisis they gain full arrest powers. The Peoples Guard may detain anyone suspected of committing a crime and turn them over to National or People Police forces for additional investigation. 
+
+### National Police Rank Structure:
+
+* Private
+* Private First Class 
+* Junior Sargent
+* Sargent
+* Master Sargent
+* Lieutenant
+* Captain
+
+
+### National Police Equipment:
+
+**Primary Weapons:**
+AKS74, 
+AKS74U,
+SVD,
+PP43,
+APS,
+GP25 (Non-Leathal Only)
+
+**Secondary:**
+PM,
+TT33
+
+**Grenades:**
+Stun Grenades,
+Smoke Grenades,
+Tear Gas Grenades
+
 
 ### Peoples Guard Forces:
 * Standard Infantry Battalion
